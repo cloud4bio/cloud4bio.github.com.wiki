@@ -1,1 +1,1 @@
-Welcome to the cloud4bio.github.com wiki!
+Welcome to the cloud4bio.github.io wiki!
