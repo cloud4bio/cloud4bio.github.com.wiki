@@ -26,6 +26,7 @@ const webFed = await import("https://episphere.github.io/lab/webFed_yjs.js")
 const fed = new webFed.WebFed({
     'signalingServer': "https://signalyjs-df59a68bd6e6.herokuapp.com",
     'selfName': "Jonas",
+    'federationName': "federation_x",
     'dataset': m.dataset
 })
 document.addEventListener("webFed_synced", (event) =>{
